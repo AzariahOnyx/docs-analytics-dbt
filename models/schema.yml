@@ -1,0 +1,53 @@
+version: 2
+
+models:
+  - name: stg_articles
+    description: "Cleaned, standardized view of documentation articles from the CMS export."
+    columns:
+      - name: article_id
+        description: "Primary key for a documentation article."
+        tests:
+          - unique
+          - not_null
+      - name: product_area
+        description: "Product the article belongs to (Personalize or Lytics)."
+        tests:
+          - not_null
+      - name: article_type
+        description: "Content type, e.g. how-to, troubleshooting, api-reference."
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['getting-started', 'how-to', 'api-reference', 'troubleshooting', 'conceptual', 'release-notes']
+
+  - name: stg_support_tickets
+    description: "Cleaned view of support ticket exports, linked to the article that resolved them where applicable."
+    columns:
+      - name: ticket_id
+        description: "Primary key for a support ticket."
+        tests:
+          - unique
+          - not_null
+      - name: article_id
+        description: "Foreign key to stg_articles. Null when no existing article addressed the issue."
+        tests:
+          - relationships:
+              arguments:
+                to: ref('stg_articles')
+                field: article_id
+              config:
+                where: "article_id is not null"
+
+  - name: fct_article_deflection
+    description: >
+      One row per article, with support ticket volume, resolution rate, and
+      escalation count. Used to identify high-traffic troubleshooting gaps,
+      the same logic behind prioritizing which articles to rewrite first.
+    columns:
+      - name: article_id
+        description: "Primary key, one row per article."
+        tests:
+          - unique
+          - not_null
+      - name: deflection_rate
+        description: "Share of tickets against this article that were resolved without escalation."

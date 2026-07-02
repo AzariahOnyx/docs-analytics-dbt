@@ -1,0 +1,7 @@
+docs_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: 'docs_analytics.duckdb'
+      threads: 4

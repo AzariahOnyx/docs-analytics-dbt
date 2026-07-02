@@ -1,0 +1,16 @@
+ticket_id,article_id,ticket_date,resolved_by_article,escalated,customer_segment
+T1001,A004,2025-02-03,true,false,enterprise
+T1002,A009,2025-03-02,true,false,mid-market
+T1003,A013,2025-03-21,false,true,enterprise
+T1004,A004,2025-02-10,true,false,mid-market
+T1005,,2025-02-14,false,true,enterprise
+T1006,A009,2025-03-05,true,false,smb
+T1007,A013,2025-03-22,true,false,enterprise
+T1008,,2025-03-28,false,true,mid-market
+T1009,A004,2025-02-20,true,false,enterprise
+T1010,A003,2025-01-25,true,false,smb
+T1011,A008,2025-02-25,true,false,mid-market
+T1012,,2025-04-01,false,true,enterprise
+T1013,A009,2025-03-10,true,false,enterprise
+T1014,A013,2025-03-25,true,false,mid-market
+T1015,A004,2025-02-28,true,false,smb

@@ -1,0 +1,16 @@
+article_id,title,product_area,article_type,published_date,word_count
+A001,Getting Started with Personalize,Personalize,getting-started,2025-01-10,850
+A002,Setting Up A/B Test Variants,Personalize,how-to,2025-01-15,620
+A003,Personalize API Authentication,Personalize,api-reference,2025-01-20,410
+A004,Troubleshooting Segment Sync Errors,Personalize,troubleshooting,2025-02-01,530
+A005,Lytics CDP Overview,Lytics,conceptual,2025-02-05,700
+A006,Lytics Identity Resolution Explained,Lytics,conceptual,2025-02-10,910
+A007,Configuring Webhook Destinations,Lytics,how-to,2025-02-18,480
+A008,Lytics API Rate Limits,Lytics,api-reference,2025-02-22,290
+A009,Common Segment Sync Failures,Lytics,troubleshooting,2025-03-01,610
+A010,Personalize Release Notes March,Personalize,release-notes,2025-03-05,320
+A011,Lytics Release Notes March,Lytics,release-notes,2025-03-05,300
+A012,Personalize Data Model Reference,Personalize,api-reference,2025-03-12,540
+A013,Debugging Failed Personalize Events,Personalize,troubleshooting,2025-03-20,690
+A014,Lytics Data Governance Guide,Lytics,conceptual,2025-03-25,760
+A015,Personalize UI Walkthrough,Personalize,getting-started,2025-04-02,510
